@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnConfirm" type="id" />
+    <item name="fabMyLoc" type="id" />
+    <item name="btnSearch" type="id" />
+</resources>

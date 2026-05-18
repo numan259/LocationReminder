@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Passive banner ad (top) -->
+    <com.google.android.gms.ads.AdView
+        android:id="@+id/bannerAd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        ads:adSize="BANNER"
+        ads:adUnitId="ca-app-pub-7423938214080069/3566293224" />
+
+    <Button
+        android:id="@+id/btnPickMap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minWidth="48dp"
+        android:minHeight="48dp"
+        android:text="@string/pick_on_map"
+        android:backgroundTint="@color/purple_soft"
+        android:textColor="@android:color/black"
+         />
+
+    <EditText
+        android:id="@+id/etReminder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/reminder_text_e_g_take_medicine"
+        android:inputType="textCapSentences|textMultiLine"
+        android:minHeight="48dp"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:minWidth="48dp"
+        android:text="@string/save_reminder"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/purple_soft"
+        android:textColor="@android:color/black"
+        />
+
+    <Button
+        android:id="@+id/btnClear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/clear_reminder"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/purple_soft"
+        android:textColor="@android:color/black"
+         />
+
+    <!-- 4×5 cm video ad (bottom) -->
+    <FrameLayout
+        android:id="@+id/videoAdContainer"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_marginTop="16dp"
+        android:background="#F5F5F5" />
+</LinearLayout>

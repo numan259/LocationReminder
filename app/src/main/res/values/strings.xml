@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Location Reminder</string>
+    <string name="set_current_location_as_home">Set current location as HOME</string>
+    <string name="reminder_text_e_g_take_medicine">Reminder text (e.g. Take medicine)</string>
+    <string name="save_reminder">Save Reminder</string>
+    <string name="pick_on_map">Pick on map</string>
+    <string name="confirm_location">Confirm location</string>
+    <string name="pin">Pin</string>
+    <string name="my_location">My location</string>
+    <string name="search_place">Search place</string>
+    <string name="search">search</string>
+    <string name="clear_reminder">Clear Reminder</string>
+    <string name="home_reminder">Home Reminder</string>
+    <string name="notify_me">Notify me</string>
+    <string name="notify_someone_else">Notify someone else</string>
+    <string name="banner_ad_unit_id" />
+    <string name="open">Open</string>
+    <string name="close">Close</string>
+    <string name="favorites">Favorites</string>
+    <string name="add_favorite">Add Favorite</string>
+</resources>

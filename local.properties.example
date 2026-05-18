@@ -1,0 +1,10 @@
+# DO NOT COMMIT THIS FILE
+# Make a copy as 'local.properties' and fill in your actual keys
+
+# Google Places API Key
+# Get this from Google Cloud Console: https://console.cloud.google.com/
+# Go to APIs & Services → Credentials → Your Android API Key
+GOOGLE_PLACES_API_KEY=YOUR_API_KEY_HERE
+
+# Optional: Firebase configuration (if using Firebase)
+# This is typically handled by google-services.json in the app/ folder
